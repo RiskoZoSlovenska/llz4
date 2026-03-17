@@ -1,6 +1,6 @@
 # llz4 - Pure-Lua LZ4 Block De/Compression
 
-`llz4` is a small, simple pure-Lua library for compressing/decompressing data using the [LZ4 block format](https://github.com/lz4/lz4/blob/836decd8a898475dcd21ed46768157f4420c9dd2/doc/lz4_Block_format.md). It was created primarily as an alternative to [`llzw`](https://github.com/RiskoZoSlovenska/llzw), though, unlike `llzw`, it doesn't do base64 encoding/decoding.
+`llz4` is a small, simple pure-Lua library for compressing/decompressing data using the [LZ4 block format](https://github.com/lz4/lz4/blob/836decd8a898475dcd21ed46768157f4420c9dd2/doc/lz4_Block_format.md). It was created primarily as an alternative to [`llzw`](https://github.com/RiskoZS/llzw), though, unlike `llzw`, it doesn't do base64 encoding/decoding.
 
 This repository contains both a standard Lua version (Lua 5.2+ or LuaJIT) and a [Luau](https://luau.org/) version, which are maintained in parallel.
 
